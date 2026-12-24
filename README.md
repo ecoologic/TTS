@@ -87,4 +87,4 @@ docker compose down
 
 ## License
 
-[MIT](LICENSE)
+[MIT NON-AI](LICENSE)
